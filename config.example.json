@@ -1,0 +1,14 @@
+{
+  "poll_seconds": 60,
+  "ledger": "seen.json",
+  "clients": [
+    {
+      "name": "my-channel",
+      "youtube_channels": ["UCxxxxxxxxxxxxxxxxxxxxxx"],
+      "tiktok_handle": "@yourhandle",
+      "style": "plain",
+      "hashtags": ["shorts", "fyp"],
+      "download_dir": "downloads"
+    }
+  ]
+}
