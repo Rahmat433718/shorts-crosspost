@@ -6,9 +6,10 @@
       "name": "my-channel",
       "youtube_channels": ["UCxxxxxxxxxxxxxxxxxxxxxx"],
       "tiktok_handle": "@yourhandle",
-      "style": "plain",
       "hashtags": ["shorts", "fyp"],
-      "download_dir": "downloads"
+      "download_dir": "downloads",
+      "privacy_level": "SELF_ONLY",
+      "only_shorts": true
     }
   ]
 }
